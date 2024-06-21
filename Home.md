@@ -72,7 +72,7 @@ To effectively conduct Android penetration testing, it is essential to have the 
 
 > * **[Dex2jar](https://github.com/pxb1988/dex2jar) :** A tool that converts .dex files to .class files, zipped as a jar file.
 
-[JD-GUI](https://java-decompiler.github.io/) : A standalone graphical utility that displays Java sources from CLASS files.
+> * **[JD-GUI](https://java-decompiler.github.io/) :** A standalone graphical utility that displays Java sources from CLASS files.
 
 > * **[JADX](https://github.com/skylot/jadx) :** Command-line and GUI tools for producing Java source code from Android Dex and APK files.
 
